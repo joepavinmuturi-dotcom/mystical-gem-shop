@@ -1,3 +1,5 @@
+import FeaturedProducts  from "./FeaturedProducts";
+
 const categories = ["Necklaces", "Rings", "Earrings", "Bracelets", "Watches", "Anklets"];
 
 export default function Home() {
@@ -33,6 +35,8 @@ export default function Home() {
                 </div>
             </section>
 
+            <FeaturedProducts/>
+
             <section id="collections" className="px-6 py-16 md:px-16">
                 <h2 className="font-display text-4xl">Collections</h2>
                 <ul className="mt-8 grid border-t-border-gold/30 sm:grid-cols-2 sm:gap-x-12">
@@ -45,7 +49,7 @@ export default function Home() {
             </section>
           </main>
 
-          <footer id="contact" className="border-t border-gold/30 px-6 py-10 text-sm text-ivory/60 md:16">
+          <footer id="contact" className="border-t border-gold/30 px-6 py-10 text-sm text-ivory/60 md:px-16">
             <p>Questions? Email joepavinmut@gmail.com</p>
             <p className="mt-2">&copy; Mystical Gem Shop</p>
           </footer>
